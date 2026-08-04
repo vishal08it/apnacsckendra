@@ -163,14 +163,16 @@ export default function Contact() {
 
         <div className="mt-16">
 
-          <iframe
-            title="Google Map"
-            src="https://www.google.com/maps?q=Sasaram,Bihar&output=embed"
-            width="100%"
-            height="400"
-            loading="lazy"
-            className="rounded-2xl shadow-xl border-0"
-          ></iframe>
+         <iframe
+  title="Apna CSC Kendra Location"
+  src="https://www.google.com/maps?q=Apna+CSC+Kendra+Shop+No+19+Opposite+SBI+Bank+Mahavir+Asthan+Mohaddiganj+Sasaram+Bihar+821115&output=embed"
+  width="100%"
+  height="400"
+  loading="lazy"
+  allowFullScreen
+  referrerPolicy="no-referrer-when-downgrade"
+  className="rounded-2xl shadow-xl border-0"
+></iframe>
 
         </div>
 

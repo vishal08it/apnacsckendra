@@ -121,9 +121,12 @@ export default function Services() {
                   Fast, Secure & Reliable Service
                 </p>
 
-                <button className="mt-5 bg-blue-900 hover:bg-blue-700 text-white px-5 py-2 rounded-lg">
-                  Apply Now
-                </button>
+               <button
+  onClick={() => (window.location.href = "tel:+919241741961")}
+  className="mt-5 bg-blue-900 hover:bg-blue-700 text-white px-5 py-2 rounded-lg transition"
+>
+  Apply Now
+</button>
 
               </div>
 
