@@ -6,30 +6,30 @@ import { FaPhoneAlt, FaWhatsapp, FaCarSide } from "react-icons/fa";
 const vehicles = [
   {
     name: "Ertiga",
-    image: "/images/dzire.AVIF",
+    image: "/images/dzire.png",
     seats: "7 Seater",
-    fuel: "Diesel",
-    // price: "₹14 / KM",
+    fuel: "Petrol",
+    bg: "from-orange-500 via-white to-green-600",
   },
   {
     name: "Maruti Swift Dzire",
     image: "/images/swift.png",
     seats: "5 Seater",
     fuel: "Petrol",
-    // price: "₹11 / KM",
+    bg: "from-orange-500 via-white to-green-600",
   },
   {
-    name: "Scorpio",
-    image: "/images/scorpio.jpg",
-    seats: "5 Seater",
-    fuel: "Petrol",
-    // price: "₹12 / KM",
+    name: "Mahindra Scorpio",
+    image: "/images/scorpio.png",
+    seats: "7 Seater",
+    fuel: "Diesel",
+    bg: "from-orange-500 via-white to-green-600",
   },
 ];
 
 export default function Vehicles() {
   return (
-    <section className="py-20 bg-slate-100">
+    <section className="py-20 bg-gray-100">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Heading */}
@@ -46,7 +46,7 @@ export default function Vehicles() {
 
         </div>
 
-        {/* Cards */}
+        {/* Vehicle Cards */}
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
@@ -54,23 +54,25 @@ export default function Vehicles() {
 
             <div
               key={index}
-              className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden"
+              className="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-300"
             >
 
-              {/* Image */}
+              {/* Image Section */}
 
-              <div className="relative h-56 bg-gray-100">
-
+              <div
+                className={`bg-gradient-to-r ${vehicle.bg} h-72 flex items-center justify-center`}
+              >
                 <Image
                   src={vehicle.image}
                   alt={vehicle.name}
-                  fill
-                  className="object-contain p-5"
+                  width={420}
+                  height={250}
+                  className="w-[90%] h-auto object-contain transition duration-500 hover:scale-110"
+                  priority
                 />
-
               </div>
 
-              {/* Body */}
+              {/* Details */}
 
               <div className="p-6">
 
@@ -84,7 +86,7 @@ export default function Vehicles() {
 
                 </div>
 
-                <div className="mt-5 space-y-2 text-gray-600">
+                <div className="mt-4 space-y-2 text-gray-700">
 
                   <p>
                     <strong>Seats:</strong> {vehicle.seats}
@@ -94,17 +96,13 @@ export default function Vehicles() {
                     <strong>Fuel:</strong> {vehicle.fuel}
                   </p>
 
-                  {/* <p>
-                    <strong>Fare:</strong> {vehicle.price}
-                  </p> */}
-
                 </div>
 
                 {/* Buttons */}
 
-                <div className="grid grid-cols-3 gap-3 mt-8">
+                <div className="grid grid-cols-3 gap-3 mt-6">
 
-                  <button className="bg-blue-900 hover:bg-blue-700 text-white py-2 rounded-lg font-semibold">
+                  <button className="bg-blue-900 hover:bg-blue-700 text-white py-2 rounded-lg font-semibold transition">
                     Book
                   </button>
 
@@ -118,6 +116,7 @@ export default function Vehicles() {
                   <a
                     href="https://wa.me/919876543210"
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-green-600 hover:bg-green-700 text-white rounded-lg flex items-center justify-center"
                   >
                     <FaWhatsapp />

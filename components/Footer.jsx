@@ -177,10 +177,10 @@ export default function Footer() {
 
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center">
 
-          <p className="text-gray-300 text-center">
-            © {new Date().getFullYear()} APNA CSC KENDRA.
-            All Rights Reserved.
-          </p>
+         <p className="text-gray-300 text-center">
+  © {new Date().getFullYear()} APNA CSC KENDRA.
+  All Rights Reserved.
+</p>
 
           <a
             href="#"

@@ -8,11 +8,11 @@ export default function Header() {
         {/* Left Side */}
         <div className="flex items-center gap-4">
 
-          <img
-            src="/images/logos.jpeg"
-            alt="Logo"
-            className="w-20 h-20 rounded-full border-4 border-yellow-400"
-          />
+         <img
+  src="/images/logos.png"
+  alt="Logo"
+  className="w-20 h-20 object-contain"
+ />
 
           <div>
             <h1 className="text-3xl font-bold text-yellow-400">
