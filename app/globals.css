@@ -24,3 +24,32 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* Moving Indian Flag Background */
+
+.indian-flag-bg {
+  background: linear-gradient(
+    90deg,
+    #ff9933 0%,
+    #ffb366 15%,
+    #ffffff 35%,
+    #d9f7d9 65%,
+    #138808 85%,
+    #0b6e04 100%
+  );
+  background-size: 300% 300%;
+  animation: indianFlagMove 8s ease-in-out infinite;
+}
+
+@keyframes indianFlagMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

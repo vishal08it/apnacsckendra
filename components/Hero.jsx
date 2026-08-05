@@ -1,17 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import {
-  FaPhoneAlt,
-  FaWhatsapp,
-  FaCheckCircle,
-} from "react-icons/fa";
+import { FaPhoneAlt, FaWhatsapp, FaCheckCircle } from "react-icons/fa";
 
 export default function Hero() {
   return (
-    <section>
+    <section id="home">
+
       {/* Hero Banner */}
-      <div className="relative h-[150px] md:h-[400px] lg:h-[450px]">
+      <div className="relative w-full h-[600px] overflow-hidden">
 
         {/* Background Image */}
         <Image
@@ -19,11 +16,11 @@ export default function Hero() {
           alt="Banner"
           fill
           priority
-          className="object-cover"
+          className="object-cover object-top"
         />
 
         {/* Overlay */}
-        <div className="absolute inset-0 bg-black/50"></div>
+        <div className="absolute inset-0 bg-black/45"></div>
 
         {/* Content */}
         <div className="absolute inset-0 flex items-center">
@@ -34,63 +31,58 @@ export default function Hero() {
 
               {/* Left Side */}
               <div className="text-white">
-
                 <p className="text-yellow-400 text-lg md:text-xl font-bold mb-2">
                   हमारी सेवाएं
                 </p>
 
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+                <h1 className="text-5xl md:text-6xl font-extrabold">
                   APNA
                 </h1>
 
-                <h2 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-red-500">
+                <h2 className="text-4xl md:text-5xl font-extrabold text-red-500">
                   TOUR & TRAVEL
                 </h2>
 
-                <p className="mt-3 text-sm md:text-lg">
+                <p className="mt-4 text-lg">
                   Dream • Explore • Discover
                 </p>
 
-                <p className="text-sm md:text-base">
+                <p className="text-lg">
                   Your Journey, Our Responsibility
                 </p>
 
-                {/* Buttons */}
-
-                <div className="flex flex-wrap gap-3 mt-6">
+                <div className="flex gap-3 mt-6 flex-wrap">
 
                   <a
-  href="tel:+919241741961"
-  className="bg-yellow-400 hover:bg-yellow-500 text-black px-5 py-2 rounded-lg font-semibold transition inline-flex items-center justify-center"
->
-  Book Now
-</a>
+                    href="tel:+919241741961"
+                    className="bg-yellow-400 hover:bg-yellow-500 text-black px-6 py-3 rounded-lg font-bold"
+                  >
+                    Book Now
+                  </a>
 
                   <a
-  href="tel:+919241741961"
-  className="bg-blue-700 hover:bg-blue-800 px-5 py-2 rounded-lg flex items-center justify-center gap-2 transition"
->
-  <FaPhoneAlt />
-  Call
-</a>
+                    href="tel:+919241741961"
+                    className="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg flex items-center gap-2"
+                  >
+                    <FaPhoneAlt />
+                    Call
+                  </a>
 
                   <a
                     href="https://wa.me/919241741961"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-green-600 hover:bg-green-700 px-5 py-2 rounded-lg flex items-center gap-2 transition"
+                    className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg flex items-center gap-2"
                   >
                     <FaWhatsapp />
                     WhatsApp
                   </a>
 
                 </div>
-
               </div>
 
               {/* Right Side */}
-
-             <div className="grid grid-cols-3 gap-4">
+               <div className="grid grid-cols-3 gap-4">
 
   {/* Scorpio */}
   <div
@@ -150,48 +142,37 @@ export default function Hero() {
           </div>
 
         </div>
+
       </div>
 
       {/* Features */}
-
       <div className="bg-blue-900 text-white">
-
         <div className="max-w-7xl mx-auto px-6 py-5">
-
           <div className="grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
 
             <div className="flex items-center justify-center gap-2">
-              <FaCheckCircle className="text-yellow-400 text-xl" />
-              <span className="text-sm font-medium">
-                Best Prices
-              </span>
+              <FaCheckCircle className="text-yellow-400" />
+              <span>Best Prices</span>
             </div>
 
             <div className="flex items-center justify-center gap-2">
-              <FaCheckCircle className="text-yellow-400 text-xl" />
-              <span className="text-sm font-medium">
-                24×7 Support
-              </span>
+              <FaCheckCircle className="text-yellow-400" />
+              <span>24×7 Support</span>
             </div>
 
             <div className="flex items-center justify-center gap-2">
-              <FaCheckCircle className="text-yellow-400 text-xl" />
-              <span className="text-sm font-medium">
-                Safe Travel
-              </span>
+              <FaCheckCircle className="text-yellow-400" />
+              <span>Safe Travel</span>
             </div>
 
             <div className="flex items-center justify-center gap-2">
-              <FaCheckCircle className="text-yellow-400 text-xl" />
-              <span className="text-sm font-medium">
-                Trusted Service
-              </span>
+              <FaCheckCircle className="text-yellow-400" />
+              <span>Trusted Service</span>
             </div>
+
 
           </div>
-
         </div>
-
       </div>
 
     </section>

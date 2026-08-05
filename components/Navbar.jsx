@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 
 export default function Navbar() {
@@ -11,25 +13,65 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="bg-yellow-400 shadow-md sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between px-6 py-3">
-        <ul className="flex flex-wrap gap-6 text-blue-900 font-semibold">
-          {menus.map((menu) => (
-            <li key={menu.name}>
-              <Link
-                href={menu.link}
-                className="hover:text-red-600 transition"
-              >
-                {menu.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
+    <nav className="indian-flag-bg shadow-md sticky top-0 z-50">
 
-        <button className="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-2">
+
+        {/* Menu */}
+        <div className="flex items-center gap-5">
+
+          {menus.map((menu) => (
+            <Link
+              key={menu.name}
+              href={menu.link}
+              className="
+                relative
+                text-black
+                font-extrabold
+                text-lg
+                px-4
+                py-2
+                rounded-lg
+                transition-all
+                duration-300
+                hover:bg-gradient-to-r
+                hover:from-sky-400
+                hover:to-cyan-500
+                hover:text-white
+                hover:scale-110
+                hover:-translate-y-1
+                hover:shadow-[0_8px_20px_rgba(14,165,233,0.6)]
+              "
+            >
+              {menu.name}
+            </Link>
+          ))}
+
+        </div>
+
+        {/* Book Now Button */}
+        <a
+          href="tel:+919241741961"
+          className="
+            bg-blue-900
+            hover:bg-green-600
+            text-white
+            px-5
+            py-2
+            rounded-lg
+            font-bold
+            text-sm
+            transition-all
+            duration-300
+            hover:scale-105
+            hover:shadow-xl
+          "
+        >
           Book Now
-        </button>
+        </a>
+
       </div>
+
     </nav>
   );
 }
