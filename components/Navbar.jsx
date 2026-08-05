@@ -4,13 +4,13 @@ import Link from "next/link";
 
 export default function Navbar() {
   const menus = [
-    { name: "Home", link: "#" },
-    { name: "About", link: "#" },
-    { name: "Services", link: "#" },
-    { name: "Tour & Travel", link: "#" },
-    { name: "Gallery", link: "#" },
-    { name: "Contact", link: "#" },
-  ];
+  { name: "Home", link: "/" },
+  { name: "About", link: "/about" },
+  { name: "Services", link: "/services" },
+  { name: "Tour & Travel", link: "/tour-travel" },
+  { name: "Gallery", link: "/gallery" },
+  { name: "Contact", link: "/contact" },
+];
 
   return (
     <nav className="indian-flag-bg shadow-md sticky top-0 z-50">
