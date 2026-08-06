@@ -11,14 +11,15 @@ export default function Home() {
     <>
       <Header />
 
-      <main>
+      <main className="w-full overflow-x-hidden">
         <Hero />
         <Services />
         <Vehicles />
         <Gallery />
         <Contact />
-        <Footer />
       </main>
+
+      <Footer />
     </>
   );
 }
