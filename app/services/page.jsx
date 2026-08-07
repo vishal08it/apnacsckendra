@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import Image from "next/image";
 import {
   FaFingerprint,
@@ -299,6 +300,7 @@ export default function ServicesPage() {
 
         </div>
       </div>
+      <Footer />
     </>
   );
 }

@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import Image from "next/image";
 import {
   FaCheckCircle,
@@ -40,7 +41,7 @@ export default function AboutPage() {
             <div className="relative mb-6 lg:mb-0">
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.6)]">
                 <Image
-                  src="/images/shop.jpg"
+                  src="/images/2.jpg"
                   alt="APNA CSC KENDRA"
                   width={700}
                   height={700}
@@ -246,6 +247,7 @@ export default function AboutPage() {
 
         </div>
       </div>
+      <Footer />
     </>
   );
 }

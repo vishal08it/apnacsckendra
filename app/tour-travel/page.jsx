@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import Image from "next/image";
 import {
   FaCar,
@@ -358,6 +359,7 @@ export default function TourAndTravelPage() {
 
         </div>
       </div>
+      <Footer />
     </>
   );
 }

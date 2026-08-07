@@ -35,24 +35,34 @@ export default function Footer() {
             </p>
 
             <div className="flex gap-3 sm:gap-4 mt-5 sm:mt-6">
-              <a
-                href="#"
-                className="bg-blue-700 hover:bg-blue-600 w-10 h-10 rounded-full flex items-center justify-center transition"
-                aria-label="Facebook"
-              >
-                <FaFacebookF />
-              </a>
+             <a
+  href="https://www.facebook.com/profile.php?id=61587161923336"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="bg-blue-700 hover:bg-blue-600 w-10 h-10 rounded-full flex items-center justify-center transition"
+  aria-label="Facebook"
+>
+  <FaFacebookF />
+</a>
 
               <a
-                href="#"
-                className="bg-pink-600 hover:bg-pink-500 w-10 h-10 rounded-full flex items-center justify-center transition"
-                aria-label="Instagram"
-              >
-                <FaInstagram />
-              </a>
+  href="https://www.instagram.com/apna_csckendra?igsh=NWFlMnVrd2R4MTFn"
+  onClick={(e) => {
+    e.preventDefault();
+    window.open(
+      'https://www.instagram.com/apna_csckendra?igsh=NWFlMnVrd2R4MTFn',
+      'InstagramPopup',
+      'width=600,height=700,scrollbars=yes,resizable=yes'
+    );
+  }}
+  className="bg-pink-600 hover:bg-pink-500 w-10 h-10 rounded-full flex items-center justify-center transition"
+  aria-label="Instagram"
+>
+  <FaInstagram />
+</a>
 
               <a
-                href="https://wa.me/919876543210"
+                href="https://wa.me/919241741961"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-green-600 hover:bg-green-500 w-10 h-10 rounded-full flex items-center justify-center transition"
@@ -61,13 +71,21 @@ export default function Footer() {
                 <FaWhatsapp />
               </a>
 
-              <a
-                href="#"
-                className="bg-red-600 hover:bg-red-500 w-10 h-10 rounded-full flex items-center justify-center transition"
-                aria-label="YouTube"
-              >
-                <FaYoutube />
-              </a>
+            <a
+  href="https://www.youtube.com/@Apnacsccenter92"
+  onClick={(e) => {
+    e.preventDefault();
+    window.open(
+      'https://www.youtube.com/@Apnacsccenter92',
+      'YouTubePopup',
+      'width=800,height=700,scrollbars=yes,resizable=yes'
+    );
+  }}
+  className="bg-red-600 hover:bg-red-500 w-10 h-10 rounded-full flex items-center justify-center transition"
+  aria-label="YouTube"
+>
+  <FaYoutube />
+</a>
             </div>
           </div>
 
@@ -85,19 +103,19 @@ export default function Footer() {
               </li>
 
               <li>
-                <Link href="#services" className="hover:text-yellow-400 transition">
+                <Link href="/services" className="hover:text-yellow-400 transition">
                   Services
                 </Link>
               </li>
 
               <li>
-                <Link href="#gallery" className="hover:text-yellow-400 transition">
+                <Link href="/gallery" className="hover:text-yellow-400 transition">
                   Gallery
                 </Link>
               </li>
 
               <li>
-                <Link href="#contact" className="hover:text-yellow-400 transition">
+                <Link href="/contact" className="hover:text-yellow-400 transition">
                   Contact
                 </Link>
               </li>
@@ -131,7 +149,7 @@ export default function Footer() {
             <div className="space-y-3 sm:space-y-4 text-sm sm:text-base">
               <div className="flex gap-3 items-start">
                 <FaPhoneAlt className="text-yellow-400 mt-1 shrink-0" />
-                <span>+91 9241741961</span>
+                <span>+91 9241741961,9963291796</span>
               </div>
 
               <div className="flex gap-3 items-start">

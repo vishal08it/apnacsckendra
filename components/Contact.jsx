@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import {
   FaPhoneAlt,
   FaEnvelope,
@@ -109,45 +110,24 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Right Side */}
-          <div className="bg-white rounded-2xl shadow-xl p-5 sm:p-8">
-            <h3 className="text-xl sm:text-2xl font-bold text-blue-900 mb-6">
-              Send Message
-            </h3>
+         <div className="flex items-center justify-center py-6">
+  <div className="relative bg-[#341F7B]/50 backdrop-blur-xl rounded-3xl p-8 shadow-2xl border-4 border-[#C198E2]/60 overflow-hidden group">
+  {/* Dynamic Background Glows */}
+  <div className="absolute inset-0 bg-gradient-to-br from-[#1264CD]/30 to-[#AE35C2]/30 opacity-60 pointer-events-none"></div>
 
-            <form className="space-y-4 sm:space-y-5">
-              <input
-                type="text"
-                placeholder="Your Name"
-                className="w-full border rounded-lg p-2.5 sm:p-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
+  <Image
+    src="/images/20.png"
+    alt="Apna CSC Kendra 3D Kiosk"
+    width={1000} // Set for the higher resolution image
+    height={1000}
+    priority
+    className="relative z-10 w-[500px] sm:w-[600px] md:w-[680px] h-auto rounded-xl object-contain transition-transform duration-300 group-hover:scale-105"
+  />
 
-              <input
-                type="email"
-                placeholder="Email Address"
-                className="w-full border rounded-lg p-2.5 sm:p-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
-
-              <input
-                type="tel"
-                placeholder="Mobile Number"
-                className="w-full border rounded-lg p-2.5 sm:p-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
-
-              <textarea
-                rows={4}
-                placeholder="Write your message..."
-                className="w-full border rounded-lg p-2.5 sm:p-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-900"
-              ></textarea>
-
-              <button
-                type="submit"
-                className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 rounded-lg transition text-sm sm:text-base"
-              >
-                Send Message
-              </button>
-            </form>
-          </div>
+  {/* Internal Frame Glow */}
+  <div className="absolute inset-0 rounded-3xl ring-2 ring-[#C198E2]/40 pointer-events-none z-20"></div>
+</div>
+</div>
 
         </div>
 
