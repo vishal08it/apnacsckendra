@@ -132,7 +132,7 @@ const vehicles = [
     image: "/images/swift.png",
   },
   {
-    name: "DZIREL",
+    name: "DZIRE",
     tagline: "Comfortable • Economical • Trusted",
     image: "/images/dzire.png",
   },
