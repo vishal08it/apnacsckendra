@@ -127,12 +127,12 @@ const vehicles = [
     image: "/images/scorpio.png",
   },
   {
-    name: "SWIFT",
+    name: "SWIFT DZIRE",
     tagline: "Stylish • Smooth • Efficient",
     image: "/images/swift.png",
   },
   {
-    name: "DZIRE",
+    name: "ERTIGA",
     tagline: "Comfortable • Economical • Trusted",
     image: "/images/dzire.png",
   },
